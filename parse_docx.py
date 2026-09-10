@@ -2,6 +2,8 @@ import zipfile
 import xml.etree.ElementTree as ET
 import sys
 
+import utils.transport
+import utils.session
 def extract_text(docx_path):
     try:
         doc = zipfile.ZipFile(docx_path)
